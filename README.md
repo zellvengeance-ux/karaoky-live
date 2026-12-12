@@ -1,5 +1,10 @@
 # Publicar la política de privacidad en GitHub Pages
 
+> **Estado: publicada.** Página activa en
+> <https://zellvengeance-ux.github.io/karaoky-live/> (repo
+> <https://github.com/zellvengeance-ux/karaoky-live>, rama `main`, carpeta raíz).
+> Para actualizarla: edita `index.html`, `git add -A`, `git commit -m "…"` y `git push`.
+
 La Microsoft Store exige una **URL pública** para la política de privacidad. Esta carpeta tiene la
 página lista (`index.html`, con la política en español e inglés) para subirla a tu cuenta
 <https://github.com/zellvengeance-ux>.
