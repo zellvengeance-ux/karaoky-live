@@ -8,7 +8,16 @@ página lista (`index.html`, con la política en español e inglés) para subirl
 
 1. Crea un repositorio **público** llamado `karaoky-live` en https://github.com/new
    (sin README, sin .gitignore).
-2. Sube el contenido de esta carpeta a la raíz del repo (`index.html` e `icono.png`).
+2. Esta carpeta ya es un repo git con un commit. Solo falta enlazarlo y subirlo:
+
+   ```bash
+   cd publicar-github
+   git remote add origin https://github.com/zellvengeance-ux/karaoky-live.git
+   git push -u origin main
+   ```
+
+   (Si pide credenciales, usa tu cuenta de GitHub o un token con permiso `repo`.)
+
 3. En el repo: **Settings → Pages → Source: Deploy from a branch → Branch: main / (root) → Save**.
 4. En uno o dos minutos queda en:
 
