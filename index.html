@@ -37,7 +37,7 @@
     <img src="icono.png" alt="Karaoky Live" />
     <div>
       <h1>Karaoky Live</h1>
-      <p class="sub">Política de Privacidad · Privacy Policy · versión 1.0 · 12 de diciembre de 2026</p>
+      <p class="sub">Política de Privacidad · Privacy Policy · versión 1.1 · 31 de diciembre de 2026</p>
     </div>
   </header>
 
@@ -46,13 +46,16 @@
   <h2 id="privacidad">Política de Privacidad (Español)</h2>
 
   <p>Karaoky Live es una aplicación de escritorio <strong>gratuita</strong> de ZellDev (Chile) que
-  muestra la letra sincronizada de la música que suena en tu computador.</p>
+  muestra la letra sincronizada de la música que suena en tu computador. El Modo Fiesta es un
+  complemento opcional de pago único que se compra dentro de la app mediante Microsoft Store.</p>
 
   <h3>En resumen</h3>
   <ul>
     <li><strong>No necesitas cuenta</strong> ni iniciar sesión.</li>
     <li><strong>No recolectamos datos personales</strong> ni usamos telemetría, analítica, publicidad ni rastreadores.</li>
     <li><strong>No vendemos ni compartimos datos</strong> con terceros con fines comerciales.</li>
+    <li><strong>Compras:</strong> el complemento opcional Modo Fiesta se compra a través de Microsoft Store.
+      La app no recibe ni guarda datos de pago; solo consulta si el complemento está activo.</li>
     <li>Todo lo que la app guarda queda <strong>solo en tu computador</strong>, en
       <code>%LOCALAPPDATA%\KaraokyLive\datos</code>.</li>
   </ul>
@@ -65,6 +68,7 @@
     <tr><td>Desfase por canción</td><td>Mantener la sincronización</td><td><code>datos\desfases.json</code></td></tr>
     <tr><td>Registro de errores</td><td>Diagnosticar fallos</td><td><code>datos\errores.log</code></td></tr>
     <tr><td>Copias de sugerencias enviadas</td><td>Respaldo local</td><td><code>datos\mejoras\</code></td></tr>
+    <tr><td>Tiempo restante de la prueba del Modo Fiesta</td><td>Mantener la prueba gratuita</td><td><code>datos\fiesta-prueba.txt</code></td></tr>
   </table>
   <p>Puedes borrar esa carpeta cuando quieras: la app la vuelve a crear vacía.</p>
 
@@ -90,6 +94,13 @@
   para saber qué suena. Esa lectura ocurre <strong>solo en tu computador</strong>: el servidor de la app
   escucha únicamente en <code>127.0.0.1</code>, nunca en la red.</p>
 
+  <h3>Compras en Microsoft Store</h3>
+  <p>El complemento opcional Modo Fiesta (US$1, pago único) se compra dentro de la app a través de
+  Microsoft Store. El pago lo procesa Microsoft: la app no recibe, ve ni almacena tarjetas, datos de
+  facturación ni credenciales de la cuenta. Solo consulta la licencia del complemento para saber si
+  está comprado y, si no lo está, guarda localmente el tiempo restante de la prueba gratuita en
+  <code>datos\fiesta-prueba.txt</code>.</p>
+
   <h3>Menores</h3>
   <p>La app no está dirigida a menores de 13 años y no recolecta datos de ninguna persona.</p>
 
@@ -101,13 +112,16 @@
   <h2 id="privacy">Privacy Policy (English)</h2>
 
   <p>Karaoky Live is a <strong>free</strong> desktop app by ZellDev (Chile) that shows the synchronized
-  lyrics of whatever is playing on your computer.</p>
+  lyrics of whatever is playing on your computer. Party Mode is an optional one-time purchase add-on
+  bought inside the app through Microsoft Store.</p>
 
   <h3>In short</h3>
   <ul>
     <li><strong>No account</strong> and no sign-in required.</li>
     <li><strong>No personal data collection</strong>, no telemetry, analytics, ads or trackers.</li>
     <li><strong>We do not sell or share data</strong> with third parties for commercial purposes.</li>
+    <li><strong>Purchases:</strong> the optional Party Mode add-on is bought through Microsoft Store.
+      The app never receives or stores payment data; it only checks whether the add-on is active.</li>
     <li>Everything the app stores stays <strong>on your computer</strong>, in
       <code>%LOCALAPPDATA%\KaraokyLive\datos</code>.</li>
   </ul>
@@ -120,6 +134,7 @@
     <tr><td>Per-song offset</td><td>Keep lyrics in sync</td><td><code>datos\desfases.json</code></td></tr>
     <tr><td>Error log</td><td>Diagnose failures</td><td><code>datos\errores.log</code></td></tr>
     <tr><td>Copies of sent feedback</td><td>Local backup</td><td><code>datos\mejoras\</code></td></tr>
+    <tr><td>Remaining Party Mode trial time</td><td>Keep the free trial</td><td><code>datos\fiesta-prueba.txt</code></td></tr>
   </table>
   <p>You can delete that folder at any time; the app recreates it empty.</p>
 
@@ -143,6 +158,13 @@
   what is playing. That reading happens <strong>only on your computer</strong>: the app server listens
   only on <code>127.0.0.1</code>, never on the network.</p>
 
+  <h3>Microsoft Store purchases</h3>
+  <p>The optional Party Mode add-on (US$1, one-time purchase) is bought inside the app through
+  Microsoft Store. Payment is processed by Microsoft: the app never receives, sees or stores card
+  details, billing data or account credentials. It only reads the add-on license to know whether it
+  is purchased and, if not, stores the remaining free-trial time locally in
+  <code>datos\fiesta-prueba.txt</code>.</p>
+
   <h3>Children</h3>
   <p>The app is not directed to children under 13 and collects no data from anyone.</p>
 
@@ -152,7 +174,7 @@
   <a href="https://github.com/zellvengeance-ux">ZellDev portfolio</a>.</p>
 
   <footer>
-    Karaoky Live 1.0 · ZellDev · Chile ·
+    Karaoky Live 1.1 · ZellDev · Chile ·
     <a href="https://github.com/zellvengeance-ux">github.com/zellvengeance-ux</a>
   </footer>
 </main>
